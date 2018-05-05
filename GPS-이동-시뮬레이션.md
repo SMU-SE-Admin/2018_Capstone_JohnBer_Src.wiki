@@ -6,7 +6,7 @@
 > `pip install gpxpy`
 
 
-#### Set speed
+#### set speed
 
 
 > gpsTest.py `speed`값 수정  
@@ -15,7 +15,7 @@
 speed = (20 * 1000) / 3600
 ```
 
-#### Custom route 
+#### custom route 
 > `gpsScript/testRoute.gpx` 수정
 
 ## Reference 
