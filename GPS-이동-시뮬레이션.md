@@ -19,5 +19,6 @@ speed = (20 * 1000) / 3600
 > `gpsScript/testRoute.gpx` 수정
 
 ## Reference 
- [Simulate GPS Movements Using GMTool & Genymotion Shell](https://www.genymotion.com/blog/simulate-gps-movements/)
-[gpx file](http://www.durunubi.kr/u/mobility/list.do?board_cd=B012&menu_div=walk)
+ - [Simulate GPS Movements Using GMTool & Genymotion Shell](https://www.genymotion.com/blog/simulate-gps-movements/)
+
+- [gpx file](http://www.durunubi.kr/u/mobility/list.do?board_cd=B012&menu_div=walk)
